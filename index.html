@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky">
+  <div class="sun-glow"></div>
+  <div class="moon"></div>
+  <div class="stars" id="stars"></div>
+  <div class="shooting-star"></div>
+</div>
+
+<header class="welcome">
+  <div class="tiny-label">A LITTLE WORLD MADE FOR YOU</div>
+  <h1>Our Little Universe</h1>
+  <p>Маленький світ, у якому живуть наші спогади ♡</p>
+  <div class="date-label">Since May 25, 2025</div>
+</header>
+
+<main>
+  <section class="garden" id="garden">
+    <div class="distant-hills"></div>
+    <div class="far-hill"></div>
+    <div class="middle-hill"></div>
+    <div class="near-hill"></div>
+
+    <div class="fireflies" id="fireflies"></div>
+
+    <div class="path">
+      <div class="path-stone s1"></div>
+      <div class="path-stone s2"></div>
+      <div class="path-stone s3"></div>
+      <div class="path-stone s4"></div>
+      <div class="path-stone s5"></div>
+      <div class="path-stone s6"></div>
+      <div class="path-stone s7"></div>
+      <div class="path-stone s8"></div>
+    </div>
+
+    <div class="tree tree-a">
+      <div class="trunk"></div><div class="crown"></div>
+    </div>
+    <div class="tree tree-b">
+      <div class="trunk"></div><div class="crown"></div>
+    </div>
+    <div class="tree tree-c">
+      <div class="trunk"></div><div class="crown"></div>
+    </div>
+
+    <div class="bush bush-a"></div>
+    <div class="bush bush-b"></div>
+    <div class="bush bush-c"></div>
+    <div class="bush bush-d"></div>
+
+    <!-- ПЕРШИЙ БУДИНОЧОК -->
+    <button class="house house-one" data-house="0" type="button" aria-label="Our Beginning">
+      <span class="roof"></span>
+      <span class="house-wall">
+        <span class="house-window"></span>
+        <span class="house-door"><span class="door-knob"></span></span>
+      </span>
+      <span class="house-label">Our Beginning</span>
+    </button>
+
+    <!-- ДРУГИЙ БУДИНОЧОК -->
+    <button class="house house-two" data-house="1" type="button" aria-label="Our Memories">
+      <span class="roof"></span>
+      <span class="house-wall">
+        <span class="house-window"></span>
+        <span class="house-door"><span class="door-knob"></span></span>
+      </span>
+      <span class="house-label">Our Memories</span>
+    </button>
+
+    <!-- ТРЕТІЙ БУДИНОЧОК -->
+    <button class="house house-three" data-house="2" type="button" aria-label="Our Future">
+      <span class="roof"></span>
+      <span class="house-wall">
+        <span class="house-window"></span>
+        <span class="house-door"><span class="door-knob"></span></span>
+      </span>
+      <span class="house-label">Our Future</span>
+    </button>
+
+    <!-- ЛІХТАРІ -->
+    <button class="garden-lamp lamp-one" type="button" aria-label="Увімкнути ліхтар">
+      <span class="lamp-top"></span>
+      <span class="lamp-glass"></span>
+      <span class="lamp-base"></span>
+      <span class="lamp-light"></span>
+    </button>
+
+    <button class="garden-lamp lamp-two" type="button" aria-label="Увімкнути ліхтар">
+      <span class="lamp-top"></span>
+      <span class="lamp-glass"></span>
+      <span class="lamp-base"></span>
+      <span class="lamp-light"></span>
+    </button>
+
+    <button class="garden-lamp lamp-three" type="button" aria-label="Увімкнути ліхтар">
+      <span class="lamp-top"></span>
+      <span class="lamp-glass"></span>
+      <span class="lamp-base"></span>
+      <span class="lamp-light"></span>
+    </button>
+
+    <!-- КВІТИ -->
+    <div class="flower-bed bed-one">
+      <button class="flower flower-pink" data-title="Маленьке щастя" data-message="Нехай у кожному дні знаходиться щось прекрасне." type="button">✿</button>
+      <button class="flower flower-white" data-title="Тепло" data-message="Деякі люди роблять звичайні дні особливими." type="button">✿</button>
+      <button class="flower flower-yellow" data-title="Усмішка" data-message="Нехай у тебе завжди буде причина усміхнутися." type="button">✿</button>
+    </div>
+
+    <div class="flower-bed bed-two">
+      <button class="flower flower-yellow" data-title="Світло" data-message="Навіть після довгого дня завжди є місце для світла." type="button">✿</button>
+      <button class="flower flower-pink" data-title="Ніжність" data-message="Найкращі речі часто не потребують гучних слів." type="button">✿</button>
+      <button class="flower flower-white" data-title="Мрії" data-message="Нехай найгарніші мрії поступово стають реальністю." type="button">✿</button>
+    </div>
+
+    <!-- ЛАВКА -->
+    <button class="bench" type="button" data-title="Місце для нас" data-message="Уяви тихий вечір, зоряне небо і час, якого нікуди не потрібно поспішати.">♡</button>
+
+<!-- ТАЄМНА ТЕМНА ГАЛЯВИНА -->
+<div class="secret-glade">
+  <div class="glade-moonlight"></div>
+  <div class="glade-bush bush-left"></div>
+  <div class="glade-bush bush-right"></div>
+
+  <div class="glade-title">The Secret Glade</div>
+  <div class="glade-subtitle">A little secret for you</div>
+
+  <button class="secret-flower" id="secretLetterTrigger" type="button" aria-label="Відкрити таємний лист">
+    <span class="flower-glow"></span>
+    <span class="flower-icon">✿</span>
+  </button>
+
+  <div class="glade-firefly glade-fly-one"></div>
+  <div class="glade-firefly glade-fly-two"></div>
+  <div class="glade-firefly glade-fly-three"></div>
+  <div class="glade-firefly glade-fly-four"></div>
+
+  <div class="glade-hint">Touch the flower ♡</div>
+</div>
+
+    <div class="grass-front"></div>
+  </section>
+
+  <p class="hint">Торкнися квітів, ліхтарів або будиночків, щоб відкрити маленькі секрети ✨</p>
+
+  <section class="bottom-message">
+    <div class="bottom-star">✧</div>
+    <p>Some places are made of memories.</p>
+    <p class="bottom-ukr">А цей світ — із наших маленьких історій.</p>
+  </section>
+</main>
+
+<!-- ВІКНО СПОГАДУ -->
+<div class="overlay" id="memoryOverlay">
+  <article class="memory-card">
+    <button class="close-button" id="closeMemory" type="button">×</button>
+    <div class="card-symbol" id="memorySymbol">✧</div>
+    <div class="card-kicker">A LITTLE SECRET</div>
+    <h2 id="memoryTitle">Теплий спогад</h2>
+    <p id="memoryText"></p>
+    <div class="card-decoration">♡</div>
+  </article>
+</div>
+
+<!-- ВІКНО БУДИНОЧКА -->
+<div class="overlay" id="houseOverlay">
+  <article class="memory-card house-card">
+    <button class="close-button" id="closeHouse" type="button">×</button>
+    <div class="photo-placeholder" id="housePhoto">
+      <span>♡</span>
+      <small>OUR SPECIAL MOMENT</small>
+    </div>
+    <div class="card-kicker">A MEMORY FROM OUR UNIVERSE</div>
+    <h2 id="houseTitle"></h2>
+    <p id="houseText"></p>
+    <blockquote id="houseQuote"></blockquote>
+    <div class="card-decoration">✧</div>
+  </article>
+</div>
+
+<!-- ТАЄМНИЙ ЛИСТ -->
+<div class="overlay" id="secretLetterOverlay">
+  <article class="memory-card secret-letter-card">
+    <button class="close-button" id="closeSecretLetter" type="button">×</button>
+
+    <div class="letter-moon">☾</div>
+    <div class="card-kicker">A LETTER JUST FOR YOU</div>
+
+    <h2>Для тебе, Катю ♡</h2>
+
+    <div class="letter-divider">✧ ─── ♡ ─── ✧</div>
+
+    <div class="letter-content">
+      <p>Я створив для тебе цей маленький світ, щоб у ньому залишилася частинка того тепла, яке ти подарувала моєму життю.</p>
+
+      <p>Тут є будиночки, квіти, ліхтарі та безліч маленьких деталей. Кожна з них — частинка нашої історії.</p>
+
+      <p>Я не знаю, скільки прекрасних моментів чекає на нас попереду, але дуже хочу, щоб ми мали ще багато приводів усміхатися, мріяти й створювати спогади.</p>
+
+      <p>Дякую тобі за моменти, які вже стали частиною моєї історії.</p>
+    </div>
+
+    <div class="letter-signature">
+      З теплом і любов'ю ♡
+    </div>
+
+    <div class="letter-final">You are part of my universe.</div>
+  </article>
+</div>
+
+<footer>Made with love ♡</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
